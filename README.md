@@ -3,16 +3,16 @@
 Full-stack JavaScript + Functional Programming 
 
 ## 🧠 Programming Philosophy
-- OOP 는 Side effect 때문에 에러율이 높은 스타일이며 유닛 테스트에 적합하지 않습니다
-- 아래 그림과 같이 생각 합니다
+- In my experience, side effects make object-oriented code more prone to bugs and harder to unit test.
+- This diagram sums up how I see it.
 
 ![FP](./media/FP.png)
 
-- 🔬 테스트 표기 커버리지 100%
-- 문서화는 개발 과정의 일부다
-- 공감 능력이 좋은 동료와 일하는 것을 좋아 합니다
-- 프로그래밍은 [TDD](https://www.youtube.com/watch?v=Jv2uxzhPFl4) and [Test](https://velog.io/@youngerjesus/%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%A6%AC%EB%B7%B0-zwrdhz3c#%ED%9A%8C%EA%B7%80-%EB%B0%A9%EC%A7%80-protection-against-regressions)로 돌아가고 세상은 [LOVE](https://www.youtube.com/watch?v=Q5bX5K76Hag) 로 돌아 간다
-- 과학적 회의주의자 입니다 [TED](https://www.ted.com/talks/samantha_agoos_5_tips_to_improve_your_critical_thinking)
+- 🔬 I aim for 100% test coverage.
+- Writing documentation is part of development.
+- I enjoy working with empathetic teammates.
+- My code runs on [TDD](https://www.youtube.com/watch?v=Jv2uxzhPFl4) and [tests](https://velog.io/@youngerjesus/%EB%8B%A8%EC%9C%84-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%A6%AC%EB%B7%B0-zwrdhz3c#%ED%9A%8C%EA%B7%80-%EB%B0%A9%EC%A7%80-protection-against-regressions). The world runs on [LOVE](https://www.youtube.com/watch?v=Q5bX5K76Hag).
+- I'm a scientific skeptic. [TED-Ed on critical thinking](https://www.ted.com/talks/samantha_agoos_5_tips_to_improve_your_critical_thinking)
 
 ## ✨ My Pet🐶 Project ✨
 
@@ -23,11 +23,11 @@ https://github.com/bichikim/web --> https://coong.io
 https://web-storybook-snowy.vercel.app
 
 ## PDP (Personal development plan)
-|년도|내용|
+| Year | Goal |
 |--|--|
-|2023| ~~사이드 프로젝트 시작하여 현상 유지 가능한 수준으로 발전 하기 (완료)~~|
-|2026| AI 사이드 프로젝트로 년 1억 벌기||
-|2027| AI 사이드 프로젝트를 팔거나 더 키워야 될 정도로 만들기|
+| 2023 | ~~Start a side project and grow it until it can sustain itself.~~ (Completed) |
+| 2026 | Earn ₩100 million a year from my AI side project. |
+| 2027 | Grow my AI side project to the point where I need to decide whether to sell it or scale it up. |
 
 ## 📫 How to reach me
 
